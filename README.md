@@ -18,7 +18,7 @@ PR-AUC: 0.8011957643870846
 Fraud precision: 0.9333333333333333
 Fraud recall: 0.7368421052631579
   
-## Run locally
+# Run locally
 1. Download `creditcard.csv` (Kaggle, "Credit Card Fraud Detection" by ULB) into this folder.
 2. `pip install -r requirements.txt`
 3. `python train.py`
