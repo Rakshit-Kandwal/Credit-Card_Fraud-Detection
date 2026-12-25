@@ -5,7 +5,7 @@ Predicts whether a card transaction is fraudulent, on a highly imbalanced datase
 Regression with SMOTE and Random Forest by PR-AUC, tunes the decision threshold
 on training data only, and serves the best model with Streamlit.
 
-Live App: rakshkandwal-creditcard-fraud-detection.streamlit.app
+Live App: https://rakshkandwal-creditcard-fraud-detection.streamlit.app/
 
 # Tech stack
 
