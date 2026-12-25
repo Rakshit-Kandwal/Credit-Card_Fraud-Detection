@@ -7,6 +7,10 @@ on training data only, and serves the best model with Streamlit.
 
 https://credit-cardfraud-detection-ndbswggcdeannjdqfdyoxq.streamlit.app/
 
+# Tech stack
+
+Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, imbalanced-learn, Streamlit
+
 ## Run locally
 1. Download `creditcard.csv` (Kaggle, "Credit Card Fraud Detection" by ULB) into this folder.
 2. `pip install -r requirements.txt`
