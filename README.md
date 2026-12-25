@@ -1,25 +1,18 @@
 # Credit Card Fraud Detection
 
-## Project Overview
-This project detects fraudulent credit card transactions from a dataset of 284,807 transactions, out of which only 492 (0.172%) were fraudulent. The dataset is highly imbalanced, which makes fraud detection challenging.
+Predicts whether a card transaction is fraudulent, on a highly imbalanced dataset
+(492 frauds in 284,807 transactions). Compares Logistic Regression, Logistic
+Regression with SMOTE and Random Forest by PR-AUC, tunes the decision threshold
+on training data only, and serves the best model with Streamlit.
 
-## Tech Stack
-- Python, Pandas, NumPy, Matplotlib, Seaborn
-- Scikit-learn - Isolation Forest
+**Live demo:** add your link here
 
-## Key Steps
-1.  *Exploratory Data Analysis (EDA):* Analyzed class distribution. Found data is 99.83% imbalanced.
-2.  *Feature Scaling:* Scaled Time and Amount features using StandardScaler.
-3.  *Model Building:* Used Isolation Forest (Unsupervised Learning) because in real-world scenarios, fraud labels are often unavailable.
-4.  *Evaluation:* Did not rely on Accuracy. Evaluated using Precision, Recall, and Confusion Matrix.
+## Run locally
+1. Download `creditcard.csv` (Kaggle, "Credit Card Fraud Detection" by ULB) into this folder.
+2. `pip install -r requirements.txt`
+3. `python train.py`
+4. `streamlit run app.py`
 
-## Results
-- *Fraud Precision:* 0.33
-- *Fraud Recall:* 0.34
-- *Confusion Matrix:* [[56797, 67], [65, 33]]
-
-## Conclusion
-Accuracy of 1.00 is misleading due to high class imbalance. Precision and Recall are the correct metrics for fraud detection problems.
-
-## Dataset
-[Kaggle - Credit Card Fraud Detection Dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+## Limitations
+- V1 to V28 are anonymised PCA features, so inputs are uploaded as CSV.
+- The train/test split is random, not by time.
