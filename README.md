@@ -5,7 +5,7 @@ Predicts whether a card transaction is fraudulent, on a highly imbalanced datase
 Regression with SMOTE and Random Forest by PR-AUC, tunes the decision threshold
 on training data only, and serves the best model with Streamlit.
 
-**Live demo:** add your link here
+https://credit-cardfraud-detection-ndbswggcdeannjdqfdyoxq.streamlit.app/
 
 ## Run locally
 1. Download `creditcard.csv` (Kaggle, "Credit Card Fraud Detection" by ULB) into this folder.
